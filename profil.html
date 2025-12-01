@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Kampus SI-3G</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 0 15px #ffffff;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .biodata-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 8px #fcfcfc;
+        }
+
+        .about-box {
+            background: #ffe9f5;
+            padding: 25px;
+            border-left: 6px solid #ff0000;
+            border-radius: 15px;
+            box-shadow: 0 0 10px #5b0101;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR TETAP -->
+<div class="container-fluid">
+    <div class="row">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="menu.html">UTAMA</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="indeks.html">BERANDA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="profil.html">PROFIL</a></li>
+                    
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">PENDUKUNG</a>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="https://store.steampowered.com/">STEAM</a></li>
+                        <li><a class="dropdown-item" href="https://store.epicgames.com/en-US">EPIC STORE</a></li>
+                        <li><a class="dropdown-item" href="https://www.ubisoft.com/en-us">UBISOFT</a></li>
+                      </ul>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                  <input class="form-control me-2" type="search" placeholder="Search">
+                  <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+              </div>
+            </div>
+          </nav>
+    </div>
+</div>
+
+<hr style="border: 3px double rgb(255, 255, 255);">
+
+
+<!-- ======= PROFILE CONTENT BARU ======= -->
+<div class="container mt-4">
+    <div class="profile-card text-center">
+
+        <!-- FOTO PROFIL -->
+        <img src="profil.jpg" alt="Foto Profil" class="profile-img">
+
+        <h2 style="color: #ff0000;">Profil Pembuat Website</h2>
+        <p class="text-muted">Tugas Mata Kuliah Desain Web Lanjutan – SI 3G</p>
+
+        <hr>
+
+        <!-- BIODATA CARD -->
+        <div class="biodata-card text-start mt-3">
+            <h4 style="color:#ff0000;">Apa Kabar</h4>
+            <ul>
+                <li><strong>Nama :</strong> Nabil Alamsyaj</li>
+                <li><strong>NIM :</strong> 24220124</li>
+                <li><strong>Kelas :</strong> SI 3G</li>
+                <li><strong>Mata Kuliah :</strong> Desain Web Lanjutan</li>
+            </ul>
+        </div>
+
+        <!-- TENTANG WEBSITE -->
+        <div class="about-box text-start mt-4">
+            <h4 style="color:#ff0000;">Tentang Website</h4>
+            <p>
+                Website ini dibuat sebagai tugas pemrograman web untuk menampilkan informasi 
+                menu, harga, dan varian dari webstore seperti :
+                <strong>STEAM</strong>, <strong>EPIC STORE</strong>, dan 
+                <strong>UBISOFT</strong>.
+            </p>
+
+            <p>Website ini mencakup halaman:</p>
+            <ul>
+                <li><strong>Beranda</strong> – Tampilan webiste</li>
+                <li><strong>Home</strong> – menu lengkap</li>
+                <li><strong>Utama/Menu</strong> – Navigasi menu</li>
+                <li><strong>Profil</strong> – kreator</li>
+            </ul>
+        </div>
+
+        <!-- TUJUAN -->
+        <div class="about-box text-start mt-4">
+            <h4 style="color:#ff0000;">Tujuan Pembuatan</h4>
+            <p>
+                Website ini Dibuat Untuk Pembelajaran desain web lanjutan dan untuk tugas saya
+            </p>
+        </div>
+
+    </div>
+</div>
+<!-- FOOTER SECTION -->
+<footer class="mt-5 text-center text-white" style="background-color: #ff0000; padding: 30px 0;">
+    <div class="container">
+
+        <h5 style="font-weight: bold;">GAME COLLECTION</h5>
+        <p style="margin-bottom: 10px;">
+            STEAM • EPIC STORE • UBISOFT
+        </p>
+
+        <p style="font-size: 14px; margin-bottom: 20px;">
+            Nabil Alamsyah — Sistem Informasi 3G
+        </p>
+
+        <div>
+            <a href="menu.html" class="text-white" style="margin: 0 10px; text-decoration: none;">Utama</a>
+            <a href="indeks.html" class="text-white" style="margin: 0 10px; text-decoration: none;">Beranda</a>
+            <a href="home.html" class="text-white" style="margin: 0 10px; text-decoration: none;">Home</a>
+            <a href="profil.html" class="text-white" style="margin: 0 10px; text-decoration: none;">Profil</a>
+        </div>
+
+        <hr style="border: 1px solid #ffffff77; width: 80%; margin: 20px auto;">
+
+        <p style="font-size: 13px;">
+            Nabil Alamsyah | SI-3G | Desain Web Lanjutan&copy; 2025 - All Rights Reserved
+        </p>
+
+    </div>
+</footer>
+<!-- END FOOTER SECTION -->
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
